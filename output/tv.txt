@@ -1,4 +1,4 @@
-# Generated: 2026-12-07T17:59:21.747530
+# Generated: 2026-12-08T05:37:54.126677
 
 📺央视频道,#genre#
 CCTV-1,http://45.192.97.170:8880/play/1.m3u8
@@ -30,7 +30,7 @@ CCTV+ 1 (600p) [Not 24/7],https://cd-live-stream.news.cctvplus.com/live/smil:CHA
 CCTV+ 2 (600p) [Not 24/7],https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 CGTN (1080p),https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 CGTN Arabic,https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-CGTN Documentary,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+CGTN Documentary,https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 CGTN Documentary (1080p),https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 CGTN French,https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 CGTN Global Biz,https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
@@ -120,9 +120,10 @@ Jiangsu Public & News Channel,https://jiangning-tv-playing-t.cm.jstv.com/jiangni
 靖江新闻綜合 [Not 24/7],http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 
 ☘️浙江频道,#genre#
-浙江钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
+浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 浙江经济生活,http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
 浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
+浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 浙江教科,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江经视,http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
@@ -179,11 +180,11 @@ Jiangsu Public & News Channel,https://jiangning-tv-playing-t.cm.jstv.com/jiangni
 遂昌综合,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
 松阳综合,http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
 Zhejiang International Channel,http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
-Zhejiang TV International,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+Zhejiang TV International,http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 上虞1新闻综合 (720p) [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 上虞1新闻综合 [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 上虞3新商都 (720p) [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-上虞3新商都 [Not 24/7],https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+上虞3新商都 [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
 上虞經濟文化 (720p) [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 上虞經濟文化 [Not 24/7],http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
@@ -208,6 +209,7 @@ Zhejiang TV International,https://p2hs.vzan.com/slowlive/317913155078575177/live
 浙江生活,http://ls.qingting.fm/live/1099.m3u8
 浙江经济,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?
 浙江遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
+浙江钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 浙江钱江频道,http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
 绍兴电视台公共,http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 萧山新闻综合 (720p) [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
@@ -218,6 +220,7 @@ Zhejiang TV International,https://p2hs.vzan.com/slowlive/317913155078575177/live
 蕭山生活頻道 [Not 24/7],http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
 衢江新闻综合,http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
 象山新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 餘姚姚江文化 (576p) [Not 24/7],https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 餘姚姚江文化 [Not 24/7],http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
 
@@ -248,7 +251,7 @@ Zhejiang TV International,https://p2hs.vzan.com/slowlive/317913155078575177/live
 福州广播电视台都市生活频道 (FZTV-3) (1080p),http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 福州广电视台新闻综合频道,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福州广电视台都市生活频道,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-福州电视台少儿频道,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+福州电视台少儿频道,http://222.179.155.21:1935/ch1.m3u8
 福州电视台少儿频道 (FZTV-少儿) (1080p),http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 
 ☘️山东频道,#genre#
@@ -258,7 +261,6 @@ QTV-1,http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
 QTV-2,http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
 QTV-3,http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
 QTV-4,http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8
-QTV-6,http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 
 ☘️重庆频道,#genre#
 江津新闻综合,http://222.179.155.21:1935/ch1.m3u8
@@ -282,7 +284,7 @@ QTV-6,http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 井研综合,https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
 仁寿综合,https://play.scrstv.com.cn/DT/live.m3u8?auth_key=60001724663204-0-0-c1cc4ded9841ac34f63cdbd3aec647ef
 叙州新闻综合,http://pili-live-hls.ybcxjd.com/jdh-live/2108111201035597.m3u8?zsicd
-雅安新闻综合,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+雅安新闻综合,https://play.yunxya.com/channellive/xinwen.m3u8
 名山综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 荥经综合,https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
 乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd
@@ -317,7 +319,7 @@ Lanzhou Culture & Tourism Channel,https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 ☘️新疆频道,#genre#
 伊犁维吾尔,http://222.179.155.21:1935/ch1.m3u8
 伊犁哈萨克,http://110.153.180.106:55555/out_3/index.m3u8
-奎屯汉语频道,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+奎屯汉语频道,http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
 奎屯哈萨克语,http://218.84.12.186:8002/hls/main/playlist.m3u8?zxinjd
 双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 可克达拉综合,http://file.loulannews.cn/nmip-media/channellive/channel103824/playlist.m3u8
@@ -373,7 +375,7 @@ Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3
 河北都市,http://1.94.31.214/php/hebei.php?id=hbds
 河北影视,http://1.94.31.214/php/hebei.php?id=hbys
 河北少儿,http://1.94.31.214/php/hebei.php?id=sekj
-河北公共,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+河北公共,http://1.94.31.214/php/hebei.php?id=hbgg
 河北农民,https://ls.qingting.fm/live/1650/64k.m3u8
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 邯郸新闻,https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
