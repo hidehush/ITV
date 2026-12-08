@@ -35990,3 +35990,238 @@
 2026-12-08 05:38:14,578 - IPTVCollector - INFO -   候选池总数: 3338, 观察中: 490, 稳定: 2840
 2026-12-08 05:38:14,578 - IPTVCollector - INFO -   本次新提升: 0
 2026-12-08 05:38:14,578 - IPTVCollector - INFO - 🎉 全部完成！
+2026-12-08 17:59:15,837 - IPTVCollector - INFO - 🚀 IPTV 智能整理平台启动
+2026-12-08 17:59:15,839 - IPTVCollector - INFO - ✅ 数据库缓存已启用: data/iptv_cache.db
+2026-12-08 17:59:16,002 - IPTVCollector - INFO - 🧹 清理 1 条彻底失效的冻结源
+2026-12-08 17:59:16,002 - IPTVCollector - INFO - ❄️ 当前冻结源: 881
+2026-12-08 17:59:16,003 - IPTVCollector - INFO - 📌 CCTV-1 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,004 - IPTVCollector - INFO - 📌 CCTV-2 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,005 - IPTVCollector - INFO - 📌 CCTV-3 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,006 - IPTVCollector - INFO - 📌 CCTV-4 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,007 - IPTVCollector - INFO - 📌 CCTV-5 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,008 - IPTVCollector - INFO - 📌 CCTV-5+ 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,009 - IPTVCollector - INFO - 📌 CCTV-6 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,010 - IPTVCollector - INFO - 📌 CCTV-7 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,011 - IPTVCollector - INFO - 📌 CCTV-8 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,012 - IPTVCollector - INFO - 📌 CCTV-9 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,013 - IPTVCollector - INFO - 📌 CCTV-10 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,014 - IPTVCollector - INFO - 📌 CCTV-11 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,014 - IPTVCollector - INFO - 📌 CCTV-12 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,015 - IPTVCollector - INFO - 📌 CCTV-13 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,016 - IPTVCollector - INFO - 📌 CCTV-14 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,017 - IPTVCollector - INFO - 📌 CCTV-15 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,018 - IPTVCollector - INFO - 📌 CCTV-16 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,019 - IPTVCollector - INFO - 📌 CCTV-17 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,020 - IPTVCollector - INFO - 📌 CCTV4欧洲 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,021 - IPTVCollector - INFO - 📌 CCTV4美洲 已设为固定源 (auto_optimize=True)
+2026-12-08 17:59:16,021 - IPTVCollector - INFO - 📌 固定源已同步
+2026-12-08 17:59:16,022 - IPTVCollector - INFO - 📋 从 demo.txt 解析到 3541 个有序频道
+2026-12-08 17:59:18,859 - IPTVCollector - INFO - 📊 Demo 匹配: 263，未匹配: 216（其中跳过 73），最终输出: 406
+2026-12-08 17:59:18,859 - IPTVCollector - INFO -    📺央视频道: 32 个频道
+2026-12-08 17:59:18,859 - IPTVCollector - INFO -    📡卫视频道: 39 个频道
+2026-12-08 17:59:18,859 - IPTVCollector - INFO -    ☘️上海频道: 6 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️江苏频道: 21 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️浙江频道: 99 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️安徽频道: 14 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️福建频道: 12 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️山东频道: 6 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️重庆频道: 9 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️四川频道: 12 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️贵州频道: 2 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️云南频道: 4 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️陕西频道: 4 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️甘肃频道: 4 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️青海频道: 3 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️新疆频道: 16 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️广东频道: 15 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️广西频道: 4 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️海南频道: 3 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️北京频道: 1 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️天津频道: 1 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️河北频道: 19 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️山西频道: 10 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️内蒙古频道: 3 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️吉林频道: 37 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️黑龙江频道: 11 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️河南频道: 3 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️湖北频道: 6 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    ☘️湖南频道: 3 个频道
+2026-12-08 17:59:18,860 - IPTVCollector - INFO -    🌊港·澳·台: 7 个频道
+2026-12-08 17:59:18,861 - IPTVCollector - INFO - ✅ M3U 已生成: output/tv.m3u (406)
+2026-12-08 17:59:18,862 - IPTVCollector - INFO - ✅ TXT 已生成: output/tv.txt
+2026-12-08 17:59:18,862 - IPTVCollector - INFO - ✅ 多源 M3U 已生成: output/tv_multi.m3u
+2026-12-08 17:59:18,866 - IPTVCollector - INFO - ✅ JSON 已生成: output/channels.json
+2026-12-08 17:59:18,866 - IPTVCollector - INFO - ✅ 所有输出文件已生成
+2026-12-08 17:59:18,866 - IPTVCollector - INFO - ⚡ 缓存初版已生成: 479 个频道
+2026-12-08 17:59:18,866 - IPTVCollector - INFO - 📋 subscribe.txt 提供 12 个源
+2026-12-08 17:59:18,866 - IPTVCollector - INFO - 📋 使用 12 个源
+2026-12-08 17:59:18,870 - IPTVCollector - INFO - 📥 拉取完成: 12/12 个源成功
+2026-12-08 17:59:19,027 - IPTVCollector - INFO - ❄️ 冻结源 896 个跳过；解冻重测 63 个；冻结表总数 881
+2026-12-08 17:59:53,917 - IPTVCollector - INFO - 🔎 最终校验剔除 1 个 Host 缓存假阳性频道
+2026-12-08 17:59:53,917 - IPTVCollector - INFO - 📊 测速完成，有效频道: 575/616（冻结跳过 896，解冻重测 63）
+2026-12-08 17:59:53,917 - IPTVCollector - INFO - 📊 通过测速: 575
+2026-12-08 18:00:48,611 - IPTVCollector - INFO - 🔍 ffmpeg 深度验证: 2 个需验证，564 个来自缓存/HTTP
+2026-12-08 18:00:56,616 - IPTVCollector - INFO - ✅ ffmpeg 验证完成: 通过 564/575 个频道
+2026-12-08 18:00:56,617 - IPTVCollector - INFO - 📊 通过ffmpeg: 564
+2026-12-08 18:00:56,625 - IPTVCollector - INFO - 📦 缓存兜底：从稳定源补充 157 个频道
+2026-12-08 18:00:56,625 - IPTVCollector - INFO - 📊 合并完成: 586 个频道（固定 324，缓存兜底 157）
+2026-12-08 18:00:56,625 - IPTVCollector - INFO - 📊 合并: 586
+2026-12-08 18:00:56,652 - IPTVCollector - INFO - 📊 黑名单过滤后: 546
+2026-12-08 18:00:59,674 - IPTVCollector - INFO - 📊 Demo 匹配: 289，未匹配: 255（其中跳过 92），最终输出: 452
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    📺央视频道: 41 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    📡卫视频道: 37 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️上海频道: 6 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️江苏频道: 27 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️浙江频道: 104 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️安徽频道: 14 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️福建频道: 12 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️山东频道: 7 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️重庆频道: 9 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️四川频道: 14 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️贵州频道: 2 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️云南频道: 4 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️陕西频道: 4 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️甘肃频道: 4 个频道
+2026-12-08 18:00:59,674 - IPTVCollector - INFO -    ☘️青海频道: 3 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️新疆频道: 16 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️广东频道: 16 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️广西频道: 4 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️海南频道: 3 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️北京频道: 1 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️天津频道: 1 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️河北频道: 21 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️山西频道: 10 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️内蒙古频道: 3 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️吉林频道: 45 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️黑龙江频道: 14 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️河南频道: 5 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️湖北频道: 6 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    ☘️湖南频道: 3 个频道
+2026-12-08 18:00:59,675 - IPTVCollector - INFO -    🌊港·澳·台: 16 个频道
+2026-12-08 18:00:59,676 - IPTVCollector - INFO - ✅ M3U 已生成: output/tv.m3u (452)
+2026-12-08 18:00:59,677 - IPTVCollector - INFO - ✅ TXT 已生成: output/tv.txt
+2026-12-08 18:00:59,678 - IPTVCollector - INFO - ✅ 多源 M3U 已生成: output/tv_multi.m3u
+2026-12-08 18:00:59,683 - IPTVCollector - INFO - ✅ JSON 已生成: output/channels.json
+2026-12-08 18:00:59,683 - IPTVCollector - INFO - ✅ 所有输出文件已生成
+2026-12-08 18:00:59,683 - IPTVCollector - INFO - ✅ 最终输出已生成
+2026-12-08 18:00:59,683 - IPTVCollector - INFO - 🚀 IPTV 自治系统启动
+2026-12-08 18:00:59,684 - IPTVCollector - INFO - ⏭️ 跳过发现阶段
+2026-12-08 18:00:59,685 - IPTVCollector - INFO - ==================================================
+阶段1.5: 测速候选源
+==================================================
+2026-12-08 18:00:59,685 - IPTVCollector - INFO - 📊 候选池中有 498 个源需要测速
+2026-12-08 18:00:59,685 - IPTVCollector - INFO - 🔍 开始测速 498 个候选源...
+2026-12-08 18:00:59,698 - IPTVCollector - INFO - ❄️ 冻结源 30 个跳过；解冻重测 43 个；冻结表总数 884
+2026-12-08 18:01:19,459 - IPTVCollector - INFO - 🔎 最终校验剔除 3 个 Host 缓存假阳性频道
+2026-12-08 18:01:19,459 - IPTVCollector - INFO - 📊 测速完成，有效频道: 122/128（冻结跳过 30，解冻重测 43）
+2026-12-08 18:01:19,460 - IPTVCollector - INFO - ✅ 测速完成: 122/498 个有效
+2026-12-08 18:01:19,460 - IPTVCollector - INFO - 📌 提升 93 个频道的稳定源...
+2026-12-08 18:01:19,461 - IPTVCollector - INFO - ✅ retest 已提升为稳定源
+2026-12-08 18:01:19,462 - IPTVCollector - INFO - ✅ Xizang TV Tibetan (720p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,463 - IPTVCollector - INFO - ✅ 新昌新闻综合 已提升为稳定源
+2026-12-08 18:01:19,464 - IPTVCollector - INFO - ✅ 庆元新闻综合 已提升为稳定源
+2026-12-08 18:01:19,465 - IPTVCollector - INFO - ✅ 上虞新商都 已提升为稳定源
+2026-12-08 18:01:19,466 - IPTVCollector - INFO - ✅ 蕭山生活頻道 [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,467 - IPTVCollector - INFO - ✅ 遂昌综合 已提升为稳定源
+2026-12-08 18:01:19,468 - IPTVCollector - INFO - ✅ 龙游生活娱乐 已提升为稳定源
+2026-12-08 18:01:19,469 - IPTVCollector - INFO - ✅ 上虞1新闻综合 (720p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,470 - IPTVCollector - INFO - ✅ 上虞新闻综合 已提升为稳定源
+2026-12-08 18:01:19,471 - IPTVCollector - INFO - ✅ 上虞3新商都 (720p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,472 - IPTVCollector - INFO - ✅ 东阳影视生活 已提升为稳定源
+2026-12-08 18:01:19,473 - IPTVCollector - INFO - ✅ 诸暨新闻综合 已提升为稳定源
+2026-12-08 18:01:19,474 - IPTVCollector - INFO - ✅ 新昌新聞綜合 (1080p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,475 - IPTVCollector - INFO - ✅ 文成新闻综合 已提升为稳定源
+2026-12-08 18:01:19,476 - IPTVCollector - INFO - ✅ 余姚综合 已提升为稳定源
+2026-12-08 18:01:19,477 - IPTVCollector - INFO - ✅ 余姚姚江文化 (576p) 已提升为稳定源
+2026-12-08 18:01:19,478 - IPTVCollector - INFO - ✅ 文成综合 已提升为稳定源
+2026-12-08 18:01:19,479 - IPTVCollector - INFO - ✅ 餘姚姚江文化 (576p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,480 - IPTVCollector - INFO - ✅ 余姚姚江文化 已提升为稳定源
+2026-12-08 18:01:19,481 - IPTVCollector - INFO - ✅ 云和新闻综合 已提升为稳定源
+2026-12-08 18:01:19,482 - IPTVCollector - INFO - ✅ 浙江遂昌 已提升为稳定源
+2026-12-08 18:01:19,483 - IPTVCollector - INFO - ✅ 青田电视台 已提升为稳定源
+2026-12-08 18:01:19,484 - IPTVCollector - INFO - ✅ 新昌生活 已提升为稳定源
+2026-12-08 18:01:19,485 - IPTVCollector - INFO - ✅ 象山新闻综合 已提升为稳定源
+2026-12-08 18:01:19,486 - IPTVCollector - INFO - ✅ 永嘉新闻综合 已提升为稳定源
+2026-12-08 18:01:19,487 - IPTVCollector - INFO - ✅ 萧山新闻综合 已提升为稳定源
+2026-12-08 18:01:19,489 - IPTVCollector - INFO - ✅ 上虞文化影院 已提升为稳定源
+2026-12-08 18:01:19,490 - IPTVCollector - INFO - ✅ 龙泉新闻综合 已提升为稳定源
+2026-12-08 18:01:19,491 - IPTVCollector - INFO - ✅ 平湖民生休闲 已提升为稳定源
+2026-12-08 18:01:19,492 - IPTVCollector - INFO - ✅ 洞头综合 已提升为稳定源
+2026-12-08 18:01:19,493 - IPTVCollector - INFO - ✅ 普陀电视台 已提升为稳定源
+2026-12-08 18:01:19,494 - IPTVCollector - INFO - ✅ 龙游新闻综合 已提升为稳定源
+2026-12-08 18:01:19,495 - IPTVCollector - INFO - ✅ 上虞1新闻综合 [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,496 - IPTVCollector - INFO - ✅ 松阳综合 已提升为稳定源
+2026-12-08 18:01:19,496 - IPTVCollector - INFO - ✅ 象山综合 已提升为稳定源
+2026-12-08 18:01:19,497 - IPTVCollector - INFO - ✅ 新昌新聞綜合 [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,498 - IPTVCollector - INFO - ✅ 武进新闻 已提升为稳定源
+2026-12-08 18:01:19,499 - IPTVCollector - INFO - ✅ 蕭山生活頻道 (720p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,501 - IPTVCollector - INFO - ✅ 嵊州综合 [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,502 - IPTVCollector - INFO - ✅ 萧山新闻综合 (720p) [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,502 - IPTVCollector - INFO - ✅ 武义新闻综合 已提升为稳定源
+2026-12-08 18:01:19,503 - IPTVCollector - INFO - ✅ 江西卫视 已提升为稳定源
+2026-12-08 18:01:19,504 - IPTVCollector - INFO - ✅ 湖州公共民生 已提升为稳定源
+2026-12-08 18:01:19,505 - IPTVCollector - INFO - ✅ 浙江教科影院 已提升为稳定源
+2026-12-08 18:01:19,506 - IPTVCollector - INFO - ✅ 白山新闻综合 [Geo-blocked] 已提升为稳定源
+2026-12-08 18:01:19,507 - IPTVCollector - INFO - ✅ 绍兴公共 已提升为稳定源
+2026-12-08 18:01:19,508 - IPTVCollector - INFO - ✅ 白城新闻综合 [Geo-blocked] 已提升为稳定源
+2026-12-08 18:01:19,509 - IPTVCollector - INFO - ✅ Baicheng TV [Geo-blocked] 已提升为稳定源
+2026-12-08 18:01:19,511 - IPTVCollector - INFO - ✅ CCTV-16 已提升为稳定源
+2026-12-08 18:01:19,511 - IPTVCollector - INFO - ✅ CCTV-5 已提升为稳定源
+2026-12-08 18:01:19,512 - IPTVCollector - INFO - ✅ CCTV-15 已提升为稳定源
+2026-12-08 18:01:19,513 - IPTVCollector - INFO - ✅ CCTV-8 已提升为稳定源
+2026-12-08 18:01:19,514 - IPTVCollector - INFO - ✅ 安徽卫视 已提升为稳定源
+2026-12-08 18:01:19,515 - IPTVCollector - INFO - ✅ 甘肃卫视 已提升为稳定源
+2026-12-08 18:01:19,516 - IPTVCollector - INFO - ✅ 湖南卫视 已提升为稳定源
+2026-12-08 18:01:19,517 - IPTVCollector - INFO - ✅ 伊犁经济法制 已提升为稳定源
+2026-12-08 18:01:19,518 - IPTVCollector - INFO - ✅ 吉林卫视 已提升为稳定源
+2026-12-08 18:01:19,522 - IPTVCollector - INFO - ✅ 磐石综合 已提升为稳定源
+2026-12-08 18:01:19,526 - IPTVCollector - INFO - ✅ Hebei TV 已提升为稳定源
+2026-12-08 18:01:19,527 - IPTVCollector - INFO - ✅ 靖江新闻綜合 [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,528 - IPTVCollector - INFO - ✅ 萧山生活 已提升为稳定源
+2026-12-08 18:01:19,529 - IPTVCollector - INFO - ✅ 新闻综合 已提升为稳定源
+2026-12-08 18:01:19,529 - IPTVCollector - INFO - ✅ 长沙新闻综合 已提升为稳定源
+2026-12-08 18:01:19,530 - IPTVCollector - INFO - ✅ 三明新闻综合 已提升为稳定源
+2026-12-08 18:01:19,531 - IPTVCollector - INFO - ✅ 安顺新闻 已提升为稳定源
+2026-12-08 18:01:19,532 - IPTVCollector - INFO - ✅ 靖江新闻综合 已提升为稳定源
+2026-12-08 18:01:19,533 - IPTVCollector - INFO - ✅ 新疆卫视 已提升为稳定源
+2026-12-08 18:01:19,534 - IPTVCollector - INFO - ✅ 祁门综合 已提升为稳定源
+2026-12-08 18:01:19,535 - IPTVCollector - INFO - ✅ RT Français（法语） 已提升为稳定源
+2026-12-08 18:01:19,536 - IPTVCollector - INFO - ✅ 广德生活 已提升为稳定源
+2026-12-08 18:01:19,537 - IPTVCollector - INFO - ✅ RT Documentary（英语纪录） 已提升为稳定源
+2026-12-08 18:01:19,538 - IPTVCollector - INFO - ✅ 荣昌综合 [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,539 - IPTVCollector - INFO - ✅ 荣昌综合 已提升为稳定源
+2026-12-08 18:01:19,541 - IPTVCollector - INFO - ✅ 福州少儿 已提升为稳定源
+2026-12-08 18:01:19,541 - IPTVCollector - INFO - ✅ 福州广播电视台都市生活频道 (FZTV-3) (1080p) 已提升为稳定源
+2026-12-08 18:01:19,542 - IPTVCollector - INFO - ✅ 桦甸综合 已提升为稳定源
+2026-12-08 18:01:19,543 - IPTVCollector - INFO - ✅ 通化新闻 [Geo-blocked] 已提升为稳定源
+2026-12-08 18:01:19,544 - IPTVCollector - INFO - ✅ 双河新闻综合 已提升为稳定源
+2026-12-08 18:01:19,545 - IPTVCollector - INFO - ✅ 太谷新闻综合 已提升为稳定源
+2026-12-08 18:01:19,546 - IPTVCollector - INFO - ✅ Harbin Movie Channel 已提升为稳定源
+2026-12-08 18:01:19,547 - IPTVCollector - INFO - ✅ 江津新闻综合 (480p) 已提升为稳定源
+2026-12-08 18:01:19,548 - IPTVCollector - INFO - ✅ 江津新闻 已提升为稳定源
+2026-12-08 18:01:19,549 - IPTVCollector - INFO - ✅ Yanbian Cinese Comprehensive Channel [Not 24/7] 已提升为稳定源
+2026-12-08 18:01:19,551 - IPTVCollector - INFO - ✅ 春晚2024 已提升为稳定源
+2026-12-08 18:01:19,552 - IPTVCollector - INFO - ✅ 海宁新闻综合 已提升为稳定源
+2026-12-08 18:01:19,553 - IPTVCollector - INFO - ✅ Dongguan Comprehensive News Channel 已提升为稳定源
+2026-12-08 18:01:19,554 - IPTVCollector - INFO - ✅ 辽宁卫视 已提升为稳定源
+2026-12-08 18:01:19,555 - IPTVCollector - INFO - ✅ 大宁综合 已提升为稳定源
+2026-12-08 18:01:19,556 - IPTVCollector - INFO - ✅ 老故事 已提升为稳定源
+2026-12-08 18:01:19,557 - IPTVCollector - INFO - ✅ 河北公共 已提升为稳定源
+2026-12-08 18:01:19,558 - IPTVCollector - INFO - ✅ 河北都市 已提升为稳定源
+2026-12-08 18:01:19,559 - IPTVCollector - INFO - ✅ 河北经济 已提升为稳定源
+2026-12-08 18:01:19,559 - IPTVCollector - INFO - ==================================================
+阶段2: 从缓存观察候选源
+==================================================
+2026-12-08 18:01:19,572 - IPTVCollector - INFO -   📊 观察进度: 100/498，稳定 0 个
+2026-12-08 18:01:19,579 - IPTVCollector - INFO -   📊 观察进度: 200/498，稳定 0 个
+2026-12-08 18:01:19,586 - IPTVCollector - INFO -   📊 观察进度: 300/498，稳定 0 个
+2026-12-08 18:01:19,594 - IPTVCollector - INFO -   📊 观察进度: 400/498，稳定 0 个
+2026-12-08 18:01:19,601 - IPTVCollector - INFO - ✅ 观察阶段完成: 0 个源达到稳定标准
+2026-12-08 18:01:19,601 - IPTVCollector - INFO - ==================================================
+阶段3: 提升稳定源
+==================================================
+2026-12-08 18:01:19,601 - IPTVCollector - INFO - 📭 没有稳定的候选源需要提升
+2026-12-08 18:01:19,601 - IPTVCollector - INFO - 📊 自治模式统计:
+2026-12-08 18:01:19,601 - IPTVCollector - INFO -   候选池总数: 3338, 观察中: 498, 稳定: 2832
+2026-12-08 18:01:19,602 - IPTVCollector - INFO -   本次新提升: 0
+2026-12-08 18:01:19,602 - IPTVCollector - INFO - 🎉 全部完成！
